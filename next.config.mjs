@@ -16,7 +16,7 @@ const nextConfig = {
       // Add production domain when deployed
       {
         protocol: 'https',
-        hostname: process.env.NEXT_PUBLIC_BACKEND_DOMAIN || 'vuthserver.tailf87741.ts.net',
+        hostname: process.env.NEXT_PUBLIC_BACKEND_DOMAIN || 'heanghomelab.taila69fe5.ts.net',
         pathname: '/media/**',
       },
       // {
